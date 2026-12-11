@@ -1,0 +1,31 @@
+# Сборка
+build/
+*.o
+*.a
+*.so
+*.exe
+*.out
+a.out
+
+# Отладка
+core
+core.*
+vgcore.*
+*.dSYM/
+
+# Редакторы
+.vscode/
+.idea/
+*.swp
+*~
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Логи и временные
+*.log
+*.tmp
+*.bak
+# Исполняемый файл игры
+dungeon_descent
